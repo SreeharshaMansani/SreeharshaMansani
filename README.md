@@ -47,11 +47,6 @@ AI-based system using Case-Based Reasoning (CBR) to improve loan approval decisi
 
 ---
 
-## 📊 GitHub Stats
-![SreeHarsha's GitHub stats](https://github-readme-stats.vercel.app/api?username=smansani&show_icons=true&theme=radical)
-
----
-
 ⭐ *Thanks for visiting my profile! Feel free to explore my repositories and reach out for collaboration.*
 
 ---
